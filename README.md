@@ -11,3 +11,9 @@ brew install jeongjaesoon/tap/agent-guard
 ```bash
 brew install jeongjaesoon/tap/semapad
 ```
+
+## Nunchi
+
+```bash
+brew install --cask jeongjaesoon/tap/nunchi
+```
