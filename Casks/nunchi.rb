@@ -1,6 +1,6 @@
 cask "nunchi" do
-  version "0.1.0"
-  sha256 "650a10d69d1169043730e0921610529541b052f9fe972e49dc075baad8434071"
+  version "0.1.1"
+  sha256 "786001f39c44fbeec501ad4a7d991d594c9816da6871ad30bb22d27bbb64f7e9"
 
   url "https://github.com/JeongJaeSoon/nunchi/releases/download/v#{version}/Nunchi-#{version}.zip"
   name "Nunchi"
