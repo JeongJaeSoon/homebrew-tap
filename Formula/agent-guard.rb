@@ -1,8 +1,8 @@
 class AgentGuard < Formula
   desc "Deterministic secret guardrails for AI coding agents"
   homepage "https://github.com/JeongJaeSoon/agent-guard"
-  url "https://github.com/JeongJaeSoon/agent-guard/releases/download/v3.18.2/agent-guard-3.18.2.tar.gz"
-  sha256 "f3dbd75018181069bb2d49b13ab1f7c0e6c672eb15eaff1a2c636c57f5e2cfce"
+  url "https://github.com/JeongJaeSoon/agent-guard/releases/download/v3.18.3/agent-guard-3.18.3.tar.gz"
+  sha256 "4d7bc9db93dafc8e9695e7c0f55a454017da67b985d58a4c3c9fec6e55cc8247"
   license "MIT"
 
   depends_on "git"
@@ -32,7 +32,7 @@ class AgentGuard < Formula
   end
 
   test do
-    assert_match "agent-guard 3.18.2", shell_output("#{bin}/agent-guard version")
+    assert_match "agent-guard 3.18.3", shell_output("#{bin}/agent-guard version")
     system bin/"agent-guard", "check"
     system bin/"agent-guard", "smoke-test"
   end
